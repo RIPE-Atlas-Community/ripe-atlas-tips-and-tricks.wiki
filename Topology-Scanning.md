@@ -4,10 +4,10 @@ There is a set of built-in measurements that attempts to do traceroutes to all r
 
 The measurement IDs for this are documented here: https://beta-docs.atlas.ripe.net/built-in/reference.html , in short:
 ``
-5051 UDP  IPv4
-5151 ICMP IPv4
-6052 UDP  IPv6
-6152 ICMP IPv6
+   5051 UDP  IPv4
+   5151 ICMP IPv4
+   6052 UDP  IPv6
+   6152 ICMP IPv6
 ``
 
 These measurements run from all the probes but are subject to the respective protocol family working on that probe 
