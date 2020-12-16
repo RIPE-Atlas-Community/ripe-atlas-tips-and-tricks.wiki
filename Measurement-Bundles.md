@@ -3,7 +3,7 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[Topology Scanning]]
 * [[DNS Resolver Capabilities]]
 * [[RPKI Repositories]]
-* [[IXP Country Jedi]]
+* [[IXP Country Jedi Measurements]]
 
 # Teredo ?
 # DNSMON
