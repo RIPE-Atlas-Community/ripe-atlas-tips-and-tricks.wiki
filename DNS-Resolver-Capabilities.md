@@ -24,6 +24,19 @@ These ongoing, repeating every hour, measurements have been started on 20 April 
 
 # NXDOMAIN rewriting
 
+This ongoing, repeating every hour, measurements has been started on 20 April 2017 during the [RIPE DNS Measurements Hackathon event](https://labs.ripe.net/Members/alun_davies/dns-measurements-hackathon-2017) and queries an non-existent domain to determine whether probe resolver do NXDOMAIN rewriting.
+
+| mdm\_id | query |  | purpose |
+|--------:|------:|-:|:--------|
+| [8311777](https://atlas.ripe.net/measurements/8311777/) | `nxdomain.ripe-hackathon2.nlnetlabs.nl` | `A` | NXDOMAIN Rewriting |
+
+# QName Minimization
+
+This ongoing, repeating every hour, measurements has been started on 20 April 2017 during the [RIPE DNS Measurements Hackathon event](https://labs.ripe.net/Members/alun_davies/dns-measurements-hackathon-2017) and returns whether or not the resolver does Qname minimization as described in [RFC7816](https://tools.ietf.org/html/rfc7816) and [draft-ietf-dnsop-rfc7816bis](https://tools.ietf.org/html/draft-ietf-dnsop-rfc7816bis)
+
+| mdm\_id | query |  | purpose |
+|--------:|------:|-:|:--------|
+| [8310250](https://atlas.ripe.net/measurements/8310250/) | `qnamemintest.internet.nl` | `TXT` | QNAME Minimization |
 
 # DNSSEC
 
@@ -84,3 +97,41 @@ These are ongoing measurements repeated every hour against the probe resolvers t
 | [8926888](https://atlas.ripe.net/measurements/8926888/) | `bogus.d3a8n1.rootcanary.net` | `A` | DS GOST, DNSKEY RSASHA256 support |
 | [8926911](https://atlas.ripe.net/measurements/8926911/) | `secure.d4a8n1.rootcanary.net` | `A` | DS SHA384, DNSKEY RSASHA256 support |
 | [8926912](https://atlas.ripe.net/measurements/8926912/) | `bogus.d4a8n1.rootcanary.net` | `A` | DS SHA384, DNSKEY RSASHA256 support |
+
+
+# Root Key Trust Anchor Sentinel
+
+These ongoing measurements, repeated every 4 hours, have started 19 July 2018 on request for the [rootcanary](https://rootcanary.org/) project, to measure the Root Trust Anchors present at the DNSSEC validating resolvers with the Root Trust Anchor mechanism described in [RFC8509](https://tools.ietf.org/html/rfc8509). Results of those measurements need to be carefully compared according the method described in [RFC8509](https://tools.ietf.org/html/rfc8509).
+
+| mdm\_id | query |  | purpose |
+|--------:|------:|-:|:--------|
+| [15283670](https://atlas.ripe.net/measurements/15283670/) | `root-key-sentinel-not-ta-19036.d2a8n3.rootcanary.net` | `A` | Root Trust Anchor Sentinel support |
+| [15283671](https://atlas.ripe.net/measurements/15283671/) | `root-key-sentinel-not-ta-20326.d2a8n3.rootcanary.net` | `A` | Root Trust Anchor Sentinel KSK 20326 Availability |
+| [16430285](https://atlas.ripe.net/measurements/16430285/) | `root-key-sentinel-is-ta-20326.d2a8n3.rootcanary.net` | `A` | Root Trust Anchor Sentinel KSK 20326 Availability |
+
+# Cache propagation measurements
+
+These ongoing measurements, repeated every hour, have started 11 October 2018 on request for the [rootcanary](https://rootcanary.org/) project, at the time to measure the time the root KSK rollover took to propagate to the resolver caches of RIPE Atlas probe resolvers.
+They can also be used to monitor how root ZSK roll-overs propagate to the resolver caches. ZSK roll-overs happen every three months.
+
+![Root KSK rollover](https://images.ctfassets.net/yj8364fopk6s/YwsHIx9pVXmDh8puo6ld1A/aae1662ad658fda98703d13279466abb/Seen_KSK_RRSIDs_from_RIPE_Atlas_Resolvers.png?w=640)
+
+| mdm\_id | query |  | purpose |
+|--------:|------:|-:|:--------|
+| [16456440](https://atlas.ripe.net/measurements/16456440/) | `.` | `DNSKEY` | Root DNSKEY rollover |
+| [16456441](https://atlas.ripe.net/measurements/16456440/) | `.` | `RRSIG` | Root DNSKEY rollover |
+
+# DNS Flagday 2019 measurements
+
+This ongoing measurements, recurring every four hours, has started 30 January 2019 for the [DNS flag day 2019](https://dnsflagday.net/2019/) event, to measure the uptake of resolvers that do not retry if sending with EDNS(0) option results in no answer. The query reaches a specially crafted authoritative nameserver that drops all queries with EDNS(0) option.
+
+| mdm\_id | query |  | purpose |
+|--------:|------:|-:|:--------|
+| [19256455](https://atlas.ripe.net/measurements/19256455/) | `$r.$p.$t.flagday.rootcanary.net.` | `A` | DNS Flag Day measurements with qbuf |
+
+# RPKI Route Origin Validation
+
+| mdm\_id | query |  | purpose |
+|--------:|------:|-:|:--------|
+| [23865475](https://atlas.ripe.net/measurements/23865475/) | `$r-$t-$p.invalid.valid4.rootcanary.net.` | `A` | IPv4 Route origin Validation |
+| [23865476](https://atlas.ripe.net/measurements/23865476/) | `$r-$t-$p.invalid.valid6.rootcanary.net.` | `AAAA` | IPv6 Route origin Validation |
