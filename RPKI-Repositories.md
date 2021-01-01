@@ -11,7 +11,9 @@ The set of RPKI repositories is fetched from http://jdr.aws.nlnetlabs.nl/api/v1/
 * a TCP-ping is performed (by doing a traceroute with TTL start/end at 255), towards RRDP (TCP/443) and rsync (TCP/873)
 * at measurement creation it is tested if the hostname of the RPKI end-point resolves to and IPv4 and/or IPv6 address and based on that IPv4 and/or IPv6 measurements for this end-point are created
 
-The measurements can be found by filtering on the tag 'rpki-repositories-bundle'
+The measurements can be found by filtering on the tag 'rpki-repositories-bundle'.
+
+The measurements are created and maintained by Emile Aben (RIPE NCC)
 
 # Code
 
