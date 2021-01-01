@@ -9,5 +9,4 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 TODO
 * Teredo ?
 * DNSMON
-* anchoring measurements
-* various build-ins
+* various built-ins
