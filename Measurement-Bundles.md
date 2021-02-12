@@ -10,6 +10,5 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[Anchoring Measurements]] - RIPE Atlas probes to anchors
 
 TODO
-* Teredo ?
 * DNSMON
 * various built-ins
