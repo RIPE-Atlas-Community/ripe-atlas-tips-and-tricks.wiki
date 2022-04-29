@@ -1,4 +1,4 @@
-This page is intended to list _measurement bundles_, ie. sets of measurements that were done for a specific purpose, that could very wel be useful for the wider community. Things to document are: who is responsible, what is it for, how to find it (measurement IDs, tags), who's using it. , where is it running etc.
+This page is intended to list _measurement bundles_, ie. sets of measurements that were done for a specific purpose, that could very well be useful for the wider community. Things to document are: who is responsible, what is it for, how to find it (measurement IDs, tags), who's using it, where is it running etc.
 
 * [[DNS Resolver Capabilities]] - All probes measuring various capabilities of the caching resolvers they have access to
 * [[Public DNS "id.server" responses]] - All probes querying public anycast resolvers for their _id.server_ string
