@@ -9,7 +9,5 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[Hitlist-based-Topology-Scanning]] - Similar to [[Topology Scanning]], IPv6 topology scanning using the [IPv6 Hitlist Service](https://ipv6hitlist.github.io/)
 * [[Anchoring Measurements]] - RIPE Atlas probes to anchors
 * [[nonDFZ Routing]] - RIPE Atlas probes to address space not announced in DFZ BGP
-
-TODO
+* Various [[built-in measurements]]
 * DNSMON
-* various built-ins
