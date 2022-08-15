@@ -24,3 +24,7 @@ To get at the data, measurement IDs are:
 Measurement tags are:
  * Cloudflare: [idserver-cloudflare](https://atlas.ripe.net/api/v2/measurements/?tags=idserver-cloudflare)
  * Quad9: [idserver-quad9](https://atlas.ripe.net/api/v2/measurements/?tags=idserver-quad9)
+
+In Aug 2022 we discovered Google public DNS ( 8.8.8.8 ) sets NSID when requested, so we created a measurement for this:
+ * Google: [43869257](https://atlas.ripe.net/measurements/43869257)
+(runs once a day, with a 'spread' of half a day)
