@@ -26,5 +26,7 @@ Measurement tags are:
  * Quad9: [idserver-quad9](https://atlas.ripe.net/api/v2/measurements/?tags=idserver-quad9)
 
 In Aug 2022 we discovered Google public DNS ( 8.8.8.8 ) sets NSID when requested, so we created a measurement for this:
- * Google: [43869257](https://atlas.ripe.net/measurements/43869257)
+* Google
+  * IPv4 [43869257](https://atlas.ripe.net/measurements/43869257)
+  * IPv6 [43896772](https://atlas.ripe.net/measurements/43896772)
 (runs once a day, with a 'spread' of half a day)
