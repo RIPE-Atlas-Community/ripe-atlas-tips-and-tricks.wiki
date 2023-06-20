@@ -14,3 +14,4 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[DNSMON]]
 * [[One-off RoV status of traceroute hop]] - Determine the first hop which does not do RoV
 * [[One-off "hostname.as112.net" TXT query]] - Show who is capturing reverse private address space queries (see also https://www.as112.net/)
+* [[Measurements toward prefixes controlled by the PEERING testbed]]
