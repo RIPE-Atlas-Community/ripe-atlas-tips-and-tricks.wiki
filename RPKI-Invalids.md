@@ -1,0 +1,10 @@
+To get an idea of route origin validation (RoV) in networks that are hosting Atlas probes, we created pings towards responding targets in BGP origins that are RPKI invalid on purpose. Measurements are done every hour (Atlas 'spread' 30 mins, which makes the measurements not hit target all around the same time), so if people deploy RoV this should be visible in these measurements within an hour. This allows to build UIs that exploit "instant gratification".
+
+Measurements are tagged with 'campaign-rpki-invalid'
+
+Currently:
+* invalid.rpki.cloudflare.com msm_id:56294013
+* cert-bad-origin.ris.ripe.net msm_id:56294056
+
+If you know more targets like this please let me know (emile DOT aben AT ripe.net)
+
