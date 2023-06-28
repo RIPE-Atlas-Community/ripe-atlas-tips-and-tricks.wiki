@@ -4,6 +4,7 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[Public DNS "id.server" responses]] - All probes querying public anycast resolvers for their _id.server_ string
 * [[DNS IPv4 equal quads reachability and responsiveness]] - Measurements towards any global IPv4 N.N.N.N target
 * [[RPKI Repositories]] - RIPE Atlas anchors measuring towards RPKI repositories
+* [[RPKI Invalids]] - pings into RPKI invalids
 * [[IXP Country Jedi Measurements]] - Probes in a country doing a traceroute mesh
 * [[Topology Scanning]] - All probes tracerouting to _random_ IP addresses on the Internet
 * [[Hitlist-based-Topology-Scanning]] - Similar to [[Topology Scanning]], IPv6 topology scanning using the [IPv6 Hitlist Service](https://ipv6hitlist.github.io/)
