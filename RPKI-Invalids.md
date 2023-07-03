@@ -4,7 +4,7 @@ Measurements are tagged with 'campaign-rpki-invalid'
 
 Currently running (this list is semi-structured to help machine parsing):
 * dst:invalid.rpki.cloudflare.com msm_id:56294013 af:4 tal:apnic anycast:true
-* dst:invalid.rpki.cloudflare.com msm_id:56877974 af:6 tal:apnic anycast:true
+* dst:invalid.rpki.cloudflare.com msm_id:56877974 af:6 tal:arin anycast:true
 * dst:cert-bad-origin.ris.ripe.net msm_id:56294056 af:4 tal:ripencc anycast:false
 * dst:cert-bad-origin.ris.ripe.net msm_id:56878119 af:6 tal:ripencc anycast:false
 
