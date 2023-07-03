@@ -8,5 +8,7 @@ Currently running (this list is semi-structured to help machine parsing):
 * dst:cert-bad-origin.ris.ripe.net msm_id:56294056 af:4 tal:ripencc anycast:false
 * dst:cert-bad-origin.ris.ripe.net msm_id:56878119 af:6 tal:ripencc anycast:false
 
+Note the IPv6 measurements are created with tag 'system-ipv6-works' while I forgot to do that for the IPv4 measurements
+
 If you know more targets like this please let me know (emile DOT aben AT ripe.net) so we can consider adding these to this set
 
