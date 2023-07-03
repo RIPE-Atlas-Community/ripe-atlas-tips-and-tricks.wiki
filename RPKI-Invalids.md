@@ -3,8 +3,9 @@ To get an idea of route origin validation (RoV) in networks that are hosting Atl
 Measurements are tagged with 'campaign-rpki-invalid'
 
 Currently running (this list is semi-structured to help machine parsing):
-* dst:invalid.rpki.cloudflare.com msm_id:56294013 tal:apnic anycast:???
-* dst:cert-bad-origin.ris.ripe.net msm_id:56294056 tal:ripencc anycast:false
+* dst:invalid.rpki.cloudflare.com msm_id:56294013 af:4 tal:apnic anycast:???
+* dst:invalid.rpki.cloudflare.com msm_id:56877974 af:6 tal:apnic anycast:???
+* dst:cert-bad-origin.ris.ripe.net msm_id:56294056 af:4 tal:ripencc anycast:false
 
 If you know more targets like this please let me know (emile DOT aben AT ripe.net) so we can consider adding these to this set
 
