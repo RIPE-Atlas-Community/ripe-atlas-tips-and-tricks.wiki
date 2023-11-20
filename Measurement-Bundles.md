@@ -6,7 +6,8 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[RPKI Repositories]] - RIPE Atlas anchors measuring towards RPKI repositories
 * [[RPKI Invalids]] - pings into RPKI invalids
 * [[IXP Country Jedi Measurements]] - Probes in a country doing a traceroute mesh
-* [[Topology Scanning]] - All probes tracerouting to _random_ IP addresses on the Internet
+* [[Topology Scanning]] - All probes tracerouting _randomly_ to the .1 IP addresses of Internet-routed prefixes
+* [[Anycast Scanning]] - All probes tracerouting _randomly_ to the .1 IP addresses of anycasted prefixes
 * [[Hitlist-based-Topology-Scanning]] - Similar to [[Topology Scanning]], IPv6 topology scanning using the [IPv6 Hitlist Service](https://ipv6hitlist.github.io/)
 * [[Anchoring Measurements]] - RIPE Atlas probes to anchors
 * [[nonDFZ Routing]] - RIPE Atlas probes to address space not announced in DFZ BGP
