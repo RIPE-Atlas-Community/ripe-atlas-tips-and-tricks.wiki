@@ -1,7 +1,7 @@
 This measurement uses a DNS rendez-vous to enable "scanning" by the team of all RIPE Atlas probes towards a set of anycast prefixes.
 The DNS rendez-vous technique is described here: https://labs.ripe.net/author/emileaben/measuring-more-internet-with-ripe-atlas/ .
 The list of anycast IPs (ie. IP addresses in anycast prefixes) is generated as follows:
-* each day (at XX:XX UTC ???) the lists of anycasted IPv4 and IPv6 prefixes are fetched from https://github.com/bgptools/anycast-prefixes
+* each day (at 00:00 UTC) the lists of anycasted IPv4 and IPv6 prefixes are fetched from https://github.com/bgptools/anycast-prefixes
 * For IPv4 the .1 of each prefix is put on the list , for IPv6 the ::1 of each prefix is put on the list
 
 This measurement is potentially useful for:
