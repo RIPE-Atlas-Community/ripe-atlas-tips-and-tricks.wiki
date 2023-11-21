@@ -1,8 +1,5 @@
-This measurement uses a DNS rendez-vous to enable "scanning" by the team of all RIPE Atlas probes towards a set of anycast prefixes.
-The DNS rendez-vous technique is described here: https://labs.ripe.net/author/emileaben/measuring-more-internet-with-ripe-atlas/ .
-The list of anycast IPs (ie. IP addresses in anycast prefixes) is generated as follows:
-* each day (at 00:00 UTC) the lists of anycasted IPv4 and IPv6 prefixes are fetched from https://github.com/bgptools/anycast-prefixes
-* For IPv4 the .1 of each prefix is put on the list , for IPv6 the ::1 of each prefix is put on the list
+This measurement probes into anycast prefixes, with all of the Atlas probes working as a team to rotate through all measurement targets. This "team probing" is facilitated by a DNS rendez-vous technique described here: https://labs.ripe.net/author/emileaben/measuring-more-internet-with-ripe-atlas/ .
+The list of anycast IPs (ie. a single ICMP responding IP address for all detected anycast prefixes) is taken from https://github.com/bgptools/anycast-prefixes at 00:00 UTC
 
 This measurement is potentially useful for:
 * finding IXPs close to probes (under the assumption that a decent amount of anycast is done at IXPs). 
