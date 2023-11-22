@@ -1,4 +1,3 @@
-## RIR Address Geo-Audit
 This project seeks to identify where Regional Internet Registry (RIR) registered addresses are physically used, and determine how each prefixes' physical geolocation compares to the registered RIR's responsible region.  This work is an effort from the [CMAND](https://www.cmand.org) research group.
 
 ## Methodology
