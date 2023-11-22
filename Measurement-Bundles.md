@@ -18,3 +18,4 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[One-off "hostname.as112.net" TXT query]] - Show who is capturing reverse private address space queries (see also https://www.as112.net/)
 * [[Measurements toward prefixes controlled by the PEERING testbed]]
 * [[Geo-latency measurements]] - Latency measurements from a large set of Atlas probes to a single machine.
+* [[RIR Address Geo-Audit Measurements]] - Latency measurements to targets in RIR prefixes to infer registration geo-consistency
