@@ -13,3 +13,5 @@ Each measurement to a target from a set of Atlas probes is assigned a unique mea
 * [Technical draft paper](https://arxiv.org/abs/2308.12436) 
 * [NANOG89 talk slides](https://www.cmand.org/neo-ip_nanog89.pdf)
 * [NANOG89 talk recording](https://www.youtube.com/watch?v=wx5edix06lM&ab_channel=NANOG)
+* [RIPE87 talk slides](https://ripe87.ripe.net/wp-content/uploads/presentations/36-neo-ip_ripe87.pdf)
+* [RIPE87 talk recording](https://ripe87.ripe.net/archives/video/1148)
