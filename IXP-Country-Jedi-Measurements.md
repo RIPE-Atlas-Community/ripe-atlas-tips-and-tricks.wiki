@@ -1,3 +1,6 @@
+**Note the IXP-country-jedi measurements have stopped (2025) and have been superseded by RIPE Atlas region meshes:https://atlas.ripe.net/docs/tools-and-code/region-meshes**
+
+
 IXP country jedi is both a piece of software and a monthly measurement campaign that is performed using that software.
 The measurement campaign consists of a mesh of traceroutes between probes within the same country. For each ASN in the country 1 or 2 probes get selected (based on them being public, and if there are 3 or more the probes furthest and closest to the capital get selected) and a traceroute mesh between all these probes is performed.
 
