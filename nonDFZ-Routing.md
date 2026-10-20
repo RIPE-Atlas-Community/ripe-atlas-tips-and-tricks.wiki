@@ -15,8 +15,14 @@ msm_id: 40071925
 # RIS
 # RIS has 2 pfx for beacons. first one is all in use, but second one not:
 # 93.175.144.0-93.175.158.255
+# documented at: https://ris.ripe.net/docs/routing-beacons/#special-beaconing-setups
 # routing data shows end of this range not in use
 dst: 93.175.158.1
 tags: testdefault,testdefault-ris
 msm_id: 40072013
+
+# RIS IPv6
+# unrouted pfx: 
+dst: 2001:7fb:dead::1
+msm_id: 225117602
 ```
