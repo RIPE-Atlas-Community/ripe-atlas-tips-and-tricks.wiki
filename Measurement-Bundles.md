@@ -19,3 +19,4 @@ This page is intended to list _measurement bundles_, ie. sets of measurements th
 * [[Measurements toward prefixes controlled by the PEERING testbed]]
 * [[Geo-latency measurements]] - Latency measurements from a large set of Atlas probes to a single machine.
 * [[RIR Address Geo-Audit Measurements]] - Latency measurements to targets in RIR prefixes to infer registration geo-consistency
+* [[MultiCDN measurements]] - Measurements towards steering hostnames for large content downloads
