@@ -1,7 +1,7 @@
 ## Playstation
 
 Measurements started Nov 2026, every 4 hrs from all RIPE Atlas probes. Traceroute, paris=1, TCP/80, lookup on probe, with a spread of 4hrs
-Info based off of https://github.com/uklans/cache-domains and industry insiders.
+Info based off of https://github.com/uklans/cache-domains and industry insiders. gst.prod.dl.playstation.net seems to be the most important one.
 
 ```
 hostname,af,msm_id,error
